@@ -1,14 +1,14 @@
 # fisika paper trading record
 
-104 sessions over 29.8 days (95.3 hours watched), 2026-10-29T12:56:17.084Z to 2026-11-28T08:38:14.092Z. Live Celo prices on free RPCs, nothing signed.
+105 sessions over 30.2 days (96.3 hours watched), 2026-10-29T12:56:17.084Z to 2026-11-28T17:46:21.044Z. Live Celo prices on free RPCs, nothing signed.
 
 | | |
 |---|---|
-| Opportunities that cleared the first check | 16387 |
+| Opportunities that cleared the first check | 16473 |
 | Paper fills (passed live re-quote and every risk limit) | 492 |
 | Paper P&L | $167.9629 |
-| P&L per watched hour | $1.7618 |
-| RPC requests | 474,219 (1.38/s) |
+| P&L per watched hour | $1.7451 |
+| RPC requests | 478,313 (1.38/s) |
 | Venue refresh failures | {"textile":150} |
 
 ## Fills by cycle
@@ -23,8 +23,8 @@
 
 ## Why opportunities were skipped
 
-- edge_bps_below_min: 14409
-- inventory_exposure: 810
+- edge_bps_below_min: 14491
+- inventory_exposure: 814
 - edge_usd_below_min: 648
 - after_requote: edge_bps_below_min: 28
 
@@ -32,6 +32,7 @@
 
 | Start | Min | RPCs | Requests | Opps | Fills | P&L |
 |---|---|---|---|---|---|---|
+| 2026-11-28 16:51 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4094 | 86 | 0 | $0.0000 |
 | 2026-11-28 07:43 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4833 | 83 | 0 | $0.0000 |
 | 2026-11-27 23:26 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4348 | 81 | 1 | $0.0628 |
 | 2026-11-27 15:01 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 5061 | 91 | 1 | $0.0511 |
@@ -79,4 +80,3 @@
 | 2026-11-14 02:24 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4210 | 232 | 5 | $0.5700 |
 | 2026-11-13 21:58 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4752 | 381 | 2 | $0.3187 |
 | 2026-11-13 15:22 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 5023 | 451 | 184 | $68.5760 |
-| 2026-11-13 06:39 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4489 | 271 | 0 | $0.0000 |
