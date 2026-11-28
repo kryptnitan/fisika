@@ -1,14 +1,14 @@
 # fisika paper trading record
 
-105 sessions over 30.2 days (96.3 hours watched), 2026-10-29T12:56:17.084Z to 2026-11-28T17:46:21.044Z. Live Celo prices on free RPCs, nothing signed.
+106 sessions over 30.4 days (97.2 hours watched), 2026-10-29T12:56:17.084Z to 2026-11-28T23:41:27.779Z. Live Celo prices on free RPCs, nothing signed.
 
 | | |
 |---|---|
-| Opportunities that cleared the first check | 16473 |
-| Paper fills (passed live re-quote and every risk limit) | 492 |
-| Paper P&L | $167.9629 |
-| P&L per watched hour | $1.7451 |
-| RPC requests | 478,313 (1.38/s) |
+| Opportunities that cleared the first check | 16520 |
+| Paper fills (passed live re-quote and every risk limit) | 493 |
+| Paper P&L | $168.0222 |
+| P&L per watched hour | $1.7292 |
+| RPC requests | 482,613 (1.38/s) |
 | Venue refresh failures | {"textile":150} |
 
 ## Fills by cycle
@@ -16,14 +16,14 @@
 | Cycle | Fills | Paper P&L | Median edge |
 |---|---|---|---|
 | USDT→COPM→USDT (uniswap-v3, textile) | 436 | $159.9933 | 40.6 bps |
-| USDT→wARS→USDT (uniswap-v3, textile) | 31 | $5.7825 | 13.2 bps |
+| USDT→wARS→USDT (uniswap-v3, textile) | 32 | $5.8418 | 13.2 bps |
 | USDT→wARS→USDT (textile, uniswap-v3) | 22 | $1.7289 | 6.9 bps |
 | USDT→wARS→USDT (textile, textile) | 2 | $0.3783 | 30.5 bps |
 | USDT→wBRL→USDT (textile, textile) | 1 | $0.0798 | 8.0 bps |
 
 ## Why opportunities were skipped
 
-- edge_bps_below_min: 14491
+- edge_bps_below_min: 14537
 - inventory_exposure: 814
 - edge_usd_below_min: 648
 - after_requote: edge_bps_below_min: 28
@@ -32,6 +32,7 @@
 
 | Start | Min | RPCs | Requests | Opps | Fills | P&L |
 |---|---|---|---|---|---|---|
+| 2026-11-28 22:46 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4300 | 47 | 1 | $0.0593 |
 | 2026-11-28 16:51 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4094 | 86 | 0 | $0.0000 |
 | 2026-11-28 07:43 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4833 | 83 | 0 | $0.0000 |
 | 2026-11-27 23:26 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4348 | 81 | 1 | $0.0628 |
@@ -79,4 +80,3 @@
 | 2026-11-14 10:19 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4421 | 270 | 6 | $0.4422 |
 | 2026-11-14 02:24 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4210 | 232 | 5 | $0.5700 |
 | 2026-11-13 21:58 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4752 | 381 | 2 | $0.3187 |
-| 2026-11-13 15:22 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 5023 | 451 | 184 | $68.5760 |
