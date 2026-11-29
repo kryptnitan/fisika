@@ -1,14 +1,14 @@
 # fisika paper trading record
 
-107 sessions over 30.7 days (98.1 hours watched), 2026-10-29T12:56:16.625Z to 2026-11-29T04:38:39.247Z. Live BNB Chain prices on free RPCs, nothing signed.
+108 sessions over 31.1 days (99.0 hours watched), 2026-10-29T12:56:16.625Z to 2026-11-29T14:14:46.497Z. Live BNB Chain prices on free RPCs, nothing signed.
 
 | | |
 |---|---|
-| Opportunities that cleared the first check | 6529 |
+| Opportunities that cleared the first check | 6532 |
 | Paper fills (passed live re-quote and every risk limit) | 0 |
 | Paper P&L | $0.0000 |
 | P&L per watched hour | $0.0000 |
-| RPC requests | 94,909 (0.27/s) |
+| RPC requests | 95,795 (0.27/s) |
 | Venue refresh failures | {"textile":207} |
 
 ## Fills by cycle
@@ -18,15 +18,16 @@
 
 ## Why opportunities were skipped
 
-- edge_bps_below_min: 6386
+- edge_bps_below_min: 6387
 - inventory_exposure: 127
 - after_requote: edge_bps_below_min: 15
-- edge_usd_below_min: 1
+- edge_usd_below_min: 3
 
 ## Sessions
 
 | Start | Min | RPCs | Requests | Opps | Fills | P&L |
 |---|---|---|---|---|---|---|
+| 2026-11-29 13:19 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 3 | 0 | $0.0000 |
 | 2026-11-29 03:43 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 0 | 0 | $0.0000 |
 | 2026-11-28 22:46 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 0 | 0 | $0.0000 |
 | 2026-11-28 16:51 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 0 | 0 | $0.0000 |
@@ -74,4 +75,3 @@
 | 2026-11-14 21:27 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 0 | 0 | $0.0000 |
 | 2026-11-14 17:03 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 2 | 0 | $0.0000 |
 | 2026-11-14 10:19 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 0 | 0 | $0.0000 |
-| 2026-11-14 02:24 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 0 | 0 | $0.0000 |
