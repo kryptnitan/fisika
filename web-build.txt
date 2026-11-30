@@ -11,7 +11,7 @@ https://nextjs.org/telemetry
    ▲ Next.js 15.5.29
 
    Creating an optimized production build ...
- ✓ Compiled successfully in 6.5s
+ ✓ Compiled successfully in 6.4s
    Linting and checking validity of types ...
    Collecting page data ...
    Generating static pages (0/8) ...
@@ -24,15 +24,15 @@ https://nextjs.org/telemetry
 
 Route (app)                                 Size  First Load JS
 ┌ ○ /                                    7.21 kB         116 kB
-├ ○ /_not-found                            991 B         103 kB
+├ ○ /_not-found                            993 B         104 kB
 ├ ○ /agent                                 26 kB         135 kB
-├ ○ /agents                              4.77 kB         113 kB
-├ ƒ /api/proxy/[...path]                   123 B         102 kB
-├ ○ /arb                                 5.66 kB         114 kB
-└ ○ /trades                              4.05 kB         113 kB
-+ First Load JS shared by all             102 kB
-  ├ chunks/901-4bb38870caa2eef7.js       46.2 kB
-  ├ chunks/e7e3044d-ffe374be2430ae06.js  54.2 kB
+├ ○ /agents                              4.79 kB         114 kB
+├ ƒ /api/proxy/[...path]                   123 B         103 kB
+├ ○ /arb                                 5.63 kB         115 kB
+└ ○ /trades                              4.04 kB         113 kB
++ First Load JS shared by all             103 kB
+  ├ chunks/399-8e58635d25abd584.js       46.6 kB
+  ├ chunks/4bb423f9-ac68d612ccf6f8ab.js  54.2 kB
   └ other shared chunks (total)           1.9 kB
 
 
