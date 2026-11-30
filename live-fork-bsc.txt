@@ -1,22 +1,23 @@
 PASS funded test wallet with 300 USDT on the BNB Chain fork
-PASS graph built from PancakeSwap + Uniswap on the fork (BNB $557.19)
-[live] completed USDT→WBNB→USDT pancake-v3,uniswap-v3 realized $-0.2048
-PASS 2-leg cycle USDT→WBNB (PancakeSwap)→USDT (Uniswap) completed in 4 txs, cost 0.0097 USDT
+PASS graph built from PancakeSwap + Uniswap on the fork (BNB $550.84)
+[live] completed USDT→WBNB→USDT pancake-v3,uniswap-v3 realized $-0.2003
+PASS 2-leg cycle USDT→WBNB (PancakeSwap)→USDT (Uniswap) completed in 4 txs, cost 0.0074 USDT
 PASS impossible minimum output reverts and moves no funds
 PASS a Celo-only venue is refused on BNB Chain
-PASS dashboard swap 25 USDT → 0.044867683941827772 WBNB via pancake-v3 (direct router build, receipt verified)
-[live] completed USDT→WBNB→USDT pancake-v3,uniswap-v3 realized $-0.1931
+PASS dashboard swap 25 USDT → 0.045385070850653597 WBNB via pancake-v3 (direct router build, receipt verified)
+[live] completed USDT→WBNB→USDT pancake-v3,uniswap-v3 realized $-0.1898
 PASS [bsc] 1. paused for 60 ticks (=10 min): 0 transactions; resumed: next loop ran (4 txs)
-[live] completed USDT→WBNB→USDT pancake-v3,uniswap-v3 realized $-0.1931
+[live] completed USDT→WBNB→USDT pancake-v3,uniswap-v3 realized $-0.1898
 PASS [bsc] 2. paused during leg 1: loop completed back to USDT, no new loop started
+[live] ledger repair: 0 entries corrected from the chain, 0 could not be matched to a payment
 PASS [bsc] 3. restarted while paused: still paused, no transactions
-[live] completed USDT→WBNB→USDT pancake-v3,uniswap-v3 realized $-0.1931
+[live] completed USDT→WBNB→USDT pancake-v3,uniswap-v3 realized $-0.1898
 PASS [bsc] 6. celo paused only: bsc kept trading; bsc paused: bsc stopped
 [agent] owner signed in 0x70997970c51812dc3a010c7d01b50e0d17dc79c8
-[agent] withdrawal w_28c6396a-5384-46c9-aac1-547fd9c128b6 1 USDT on bsc requested by owner
-[withdraw] sent w_28c6396a-5384-46c9-aac1-547fd9c128b6 1 USDT tx 0x161f71753ca73529a326338b97bf0bfe03320977dfcfa6ae90b260ba84d8be9b
-[agent] withdrawal w_5ba8d589-bdf2-4d2c-bd6e-169509dfcb79 max native on bsc requested by owner
-[withdraw] sent w_5ba8d589-bdf2-4d2c-bd6e-169509dfcb79 9.993275298 native tx 0x4498cc0521b879d5c24d1b88405797faec3b96bf8a7c4df3534b0047b4992870
-PASS [bsc] 5. deposit $1 (0x11507c65…) and withdraw $1 (0x161f7175…) to the owner; balances, funding history and trade history updated; Max BNB kept the gas reserve
+[agent] withdrawal w_369d3d6b-a652-4ad5-a851-d627413e0b25 1 USDT on bsc requested by owner
+[withdraw] sent w_369d3d6b-a652-4ad5-a851-d627413e0b25 1 USDT tx 0xd9d44951eabb420d617de1cac9fcdb56ebd726364b0083e9a90a0190598e6a9a
+[agent] withdrawal w_a7df9db9-15d3-4e08-92f9-a8e55a2f512d max native on bsc requested by owner
+[withdraw] sent w_a7df9db9-15d3-4e08-92f9-a8e55a2f512d 9.993275355 native tx 0xbe99281724832dab15e1cd8e93a9df7850d9ec54c011d113d70afc4b8d1f253e
+PASS [bsc] 5. deposit $1 (0x8cea205d…) and withdraw $1 (0xd9d44951…) to the owner; balances, funding history and trade history updated; Max BNB kept the gas reserve
 
 11 checks passed
