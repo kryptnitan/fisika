@@ -1,7 +1,7 @@
 No files changed, compilation skipped
 
 Ran 14 tests for test/FisikaExecutor.t.sol:FisikaExecutorTest
-[PASS] testFuzz_feeNeverExceedsCap(uint96,uint16) (runs: 512, μ: 288114, ~: 290179)
+[PASS] testFuzz_feeNeverExceedsCap(uint96,uint16) (runs: 512, μ: 288589, ~: 290179)
 [PASS] test_badPatchOffset() (gas: 154660)
 [PASS] test_deadline() (gas: 48922)
 [PASS] test_feeCap() (gas: 48820)
@@ -15,29 +15,29 @@ Ran 14 tests for test/FisikaExecutor.t.sol:FisikaExecutorTest
 [PASS] test_reentrancyBlocked() (gas: 1305013)
 [PASS] test_singleLeg() (gas: 281130)
 [PASS] test_targetMustBeAllowlisted() (gas: 68110)
-Suite result: ok. 14 passed; 0 failed; 0 skipped; finished in 48.54ms (50.49ms CPU time)
+Suite result: ok. 14 passed; 0 failed; 0 skipped; finished in 34.18ms (35.72ms CPU time)
 
 Ran 5 tests for test/FisikaExecutor.fork.t.sol:FisikaExecutorForkTest
-[PASS] test_fork_crossVenueTwoHopAtomic() (gas: 943216)
+[PASS] test_fork_crossVenueTwoHopAtomic() (gas: 943239)
 Logs:
-  USDT->USDC->USDm out 99760066859610213390
+  USDT->USDC->USDm out 99750005319453560556
 
-[PASS] test_fork_mentoQuoteMatchesExecution() (gas: 884513)
+[PASS] test_fork_mentoQuoteMatchesExecution() (gas: 884581)
 Logs:
-  FPMM USDC/USDm holds USDm 36710 USDC 24465
-  FPMM USDT/USDm holds USDm 24673 USDT 37078
-  USDC->USDm mento quoted 99965003000000000000 executed 99965003000000000000
+  FPMM USDC/USDm holds USDm 54662 USDC 6537
+  FPMM USDT/USDm holds USDm 26799 USDT 34970
+  USDC->USDm mento quoted 99964135173600000000 executed 99964135173600000000
 
-[PASS] test_fork_mentoV3ThenV2BrokerAtomic() (gas: 1084745)
+[PASS] test_fork_mentoV3ThenV2BrokerAtomic() (gas: 1084813)
 Logs:
-  USDC->USDm->KESm out 6438864864671437865972
+  USDC->USDm->KESm out 6441598902865128117251
 
-[PASS] test_fork_slippageGuardRevertsWholeRoute() (gas: 747964)
-[PASS] test_fork_uniswapSingleLeg() (gas: 637103)
+[PASS] test_fork_slippageGuardRevertsWholeRoute() (gas: 747941)
+[PASS] test_fork_uniswapSingleLeg() (gas: 637067)
 Logs:
-  USDT->USDC uni fee 100 out 99894887
+  USDT->USDC uni fee 100 out 99885679
 
-Suite result: ok. 5 passed; 0 failed; 0 skipped; finished in 11.80s (29.08s CPU time)
+Suite result: ok. 5 passed; 0 failed; 0 skipped; finished in 16.33s (36.89s CPU time)
 
 ╭------------------------------------------------+-----------------+--------+--------+--------+---------╮
 | src/FisikaExecutor.sol:FisikaExecutor Contract |                 |        |        |        |         |
@@ -52,7 +52,7 @@ Suite result: ok. 5 passed; 0 failed; 0 skipped; finished in 11.80s (29.08s CPU 
 |------------------------------------------------+-----------------+--------+--------+--------+---------|
 | acceptOwnership                                |           33065 |  33065 |  33065 |  33065 |       1 |
 |------------------------------------------------+-----------------+--------+--------+--------+---------|
-| execute                                        |           31306 | 226295 | 226742 | 747223 |     274 |
+| execute                                        |           31306 | 227011 | 226742 | 747291 |     274 |
 |------------------------------------------------+-----------------+--------+--------+--------+---------|
 | owner                                          |            2391 |   2391 |   2391 |   2391 |       2 |
 |------------------------------------------------+-----------------+--------+--------+--------+---------|
@@ -112,7 +112,7 @@ Suite result: ok. 5 passed; 0 failed; 0 skipped; finished in 11.80s (29.08s CPU 
 |----------------------------------+-----------------+-------+--------+-------+---------|
 | allowance                        |            2732 |  2732 |   2732 |  2732 |       1 |
 |----------------------------------+-----------------+-------+--------+-------+---------|
-| approve                          |           24267 | 34378 |  44356 | 44380 |     525 |
+| approve                          |           24267 | 34379 |  44356 | 44380 |     525 |
 |----------------------------------+-----------------+-------+--------+-------+---------|
 | balanceOf                        |             529 |   555 |    529 |  2529 |     530 |
 |----------------------------------+-----------------+-------+--------+-------+---------|
@@ -144,4 +144,4 @@ Suite result: ok. 5 passed; 0 failed; 0 skipped; finished in 11.80s (29.08s CPU 
 ╰----------------------------------------+-----------------+--------+--------+--------+---------╯
 
 
-Ran 2 test suites in 11.81s (11.85s CPU time): 19 tests passed, 0 failed, 0 skipped (19 total tests)
+Ran 2 test suites in 16.33s (16.37s CPU time): 19 tests passed, 0 failed, 0 skipped (19 total tests)
