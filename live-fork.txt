@@ -1,29 +1,30 @@
 PASS funded test wallet with 300 USDT from the fork
-[live] completed USDT→USDm→USDT uniswap-v3,mento realized $-0.0063
-PASS 2-leg cycle USDT→USDm→USDT completed in 4 txs, cost 0.0012 USDT, ledger P&L $-0.0063
-[live] completed USDT→USDm→KESm→USDm→USDT uniswap-v3,mento-v2,mento-v2,mento realized $-0.4044
-PASS 4-leg cycle via Mento v2 completed in 8 txs, ledger P&L $-0.4044
+[live] completed USDT→USDm→USDT uniswap-v3,mento realized $-0.0062
+PASS 2-leg cycle USDT→USDm→USDT completed in 4 txs, cost 0.0011 USDT, ledger P&L $-0.0062
+[live] completed USDT→USDm→KESm→USDm→USDT uniswap-v3,mento-v2,mento-v2,mento realized $-0.4043
+PASS 4-leg cycle via Mento v2 completed in 8 txs, ledger P&L $-0.4043
 PASS ledger and status file written
 PASS impossible minimum output reverts and moves no funds
 PASS Textile leg without a key is refused
-[live] unwound USDm→USDT mento realized $-0.0021 · loop could not finish leg 2: sold USDm on mento
-PASS unfinished loop recovered on its own: sold back in 6 txs, real cost 0.0012 USDT, ledger $-0.0021
-node:internal/modules/run_main:123
-    triggerUncaughtException(
-    ^
+[live] unwound USDm→USDT mento realized $-0.0020 · loop could not finish leg 2: sold USDm on mento
+PASS unfinished loop recovered on its own: sold back in 6 txs, real cost 0.0011 USDT, ledger $-0.0020
+[live] unwound USDm→USDT mento realized $-0.0003 · automatic recovery: sold USDm on mento (cost unknown: P&L is gas only)
+PASS held tokens sold back automatically
+[live] ledger repair: 0 entries corrected from the chain, 0 could not be matched to a payment
+PASS losing path benched and remembered across restarts
+[live] completed USDT→USDm→USDT uniswap-v3,uniswap-v3 realized $-0.0022
+PASS [celo] 1. paused for 60 ticks (=10 min): 0 transactions; resumed: next loop ran (5 txs)
+[live] completed USDT→USDm→USDT uniswap-v3,uniswap-v3 realized $-0.0021
+PASS [celo] 2. paused during leg 1: loop completed back to USDT, no new loop started
+[live] ledger repair: 0 entries corrected from the chain, 0 could not be matched to a payment
+PASS [celo] 3. restarted while paused: still paused, no transactions
+[live] completed USDT→USDm→USDT uniswap-v3,uniswap-v3 realized $-0.0021
+PASS [celo] 6. bsc paused only: celo kept trading; celo paused: celo stopped
+[agent] owner signed in 0x70997970c51812dc3a010c7d01b50e0d17dc79c8
+[agent] withdrawal w_addc6a72-3a6f-4987-92c6-c30ca1cfe6cc 1 USDT on celo requested by owner
+[withdraw] sent w_addc6a72-3a6f-4987-92c6-c30ca1cfe6cc 1 USDT tx 0xf404a17e7580ee9265daf891667ad1c25fdbd91e95d3ad2c1fb7856afb722243
+[agent] withdrawal w_25f2563a-843c-46f9-b568-ccd05a7de216 max native on celo requested by owner
+[withdraw] sent w_25f2563a-843c-46f9-b568-ccd05a7de216 99.34449458802377505 native tx 0xf703f1e448c125550f7c52de4a9d6f97b15d6dd271ad092ab3653d1fb0bab66f
+PASS [celo] 5. deposit $1 (0xd0ac3e9a…) and withdraw $1 (0xf404a17e…) to the owner; balances, funding history and trade history updated; Max CELO kept the gas reserve
 
-AssertionError [ERR_ASSERTION]: USDm seen as held
-
-0 !== 1
-
-    at file:///home/runner/work/fisika/fisika/apps/api/test-fork/live-fork.ts:178:10
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
-  generatedMessage: false,
-  code: 'ERR_ASSERTION',
-  actual: 0,
-  expected: 1,
-  operator: 'strictEqual',
-  diff: 'simple'
-}
-
-Node.js v22.23.5
+14 checks passed
