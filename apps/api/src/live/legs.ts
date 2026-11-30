@@ -244,7 +244,8 @@ async function runLeg(c: Chain, e: Edge, amountIn: bigint, minOut: bigint, texti
   // retried because a public RPC pool can answer from a node that has not seen the block yet.
   const swapTx = txs[txs.length - 1];
   const fromLogs = receivedFromLogs(swapTx?.logs, e.tokenOut, c.account);
-  const received = fromLogs ?? (await balanceAtLeast(c, e.tokenOut, before + minOut)) - before;
+  // Textile can settle in a later transaction from its own filler, so give it up to 2 minutes to land.
+  const received = fromLogs ?? (await balanceAtLeast(c, e.tokenOut, before + minOut, e.venue === 'textile' ? 60 : 10)) - before;
   if (received < minOut) throw new LegError(`received ${received}, below minimum ${minOut} (${fromLogs === null ? 'balance' : 'receipt'})`, false, [...txs]);
   return { amountOut: received, txs };
 }

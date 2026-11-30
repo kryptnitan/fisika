@@ -92,6 +92,7 @@ export interface PathStat {
 }
 
 const HOUR = 3_600_000;
+const transferEvent = parseAbiItem('event Transfer(address indexed from, address indexed to, uint256 value)');
 const pathKey = (path: string, venues: readonly string[]) => `${path}|${venues.join(',')}`;
 
 /** The configured sizes that fit, plus the cap itself, so a wallet sized for one full trade can make it. */
@@ -182,12 +183,42 @@ export class LiveTrader {
     const text = await readFile(this.cfg.ledgerPath, 'utf8');
     const lines = text.trim().split('\n').filter(Boolean).map((l) => JSON.parse(l) as LedgerEntry);
     const start = this.cfg.startTokens[0]!;
+    const me = this.chain.account.toLowerCase();
     let fixed = 0;
-    for (const l of lines) {
+    let unresolved = 0;
+    for (let i = 0; i < lines.length; i++) {
+      const l = lines[i]!;
       if (l.status !== 'completed' || l.pnlv || !l.txs.length) continue;
-      const r = await this.chain.pub.getTransactionReceipt({ hash: l.txs[l.txs.length - 1] as Hex }).catch(() => null);
-      const out = r ? receivedFromLogs(r.logs, start, this.chain.account) : null;
-      if (out === null) continue;
+      const receipts = [];
+      for (const h of l.txs) receipts.push(await this.chain.pub.getTransactionReceipt({ hash: h as Hex }).catch(() => null));
+      // 1. Paid inside the loop's own transactions (Uniswap, Mento).
+      let out: bigint | null = null;
+      for (const r of receipts) {
+        const got = r ? receivedFromLogs(r.logs, start, this.chain.account) : null;
+        if (got !== null) out = (out ?? 0n) + got;
+      }
+      // 2. Paid afterwards by a settlement transaction (Textile): the first transfer of the start token into the
+      //    wallet after the loop's last transaction and before the next ledger entry, of a plausible size.
+      const last = receipts[receipts.length - 1];
+      if (out === null && last) {
+        const nextHash = lines.slice(i + 1).find((x) => x.txs.length)?.txs[0];
+        const nextR = nextHash ? await this.chain.pub.getTransactionReceipt({ hash: nextHash as Hex }).catch(() => null) : null;
+        const from = last.blockNumber;
+        const to = nextR ? nextR.blockNumber : from + 2_000n;
+        const amountIn = BigInt(l.amountIn);
+        for (let lo = from; lo <= to && out === null; lo += 500n) {
+          const hi = lo + 499n < to ? lo + 499n : to;
+          const logs = await this.chain.pub
+            .getLogs({ address: start, event: transferEvent, args: { to: this.chain.account }, fromBlock: lo, toBlock: hi })
+            .catch(() => []);
+          const hit = logs.find((g) => g.args.from?.toLowerCase() !== me && g.args.value !== undefined && g.args.value > amountIn / 2n && g.args.value < amountIn * 2n);
+          if (hit) out = hit.args.value!;
+        }
+      }
+      if (out === null) {
+        unresolved++;
+        continue;
+      }
       const dec = l.startDecimals ?? this.tokens.decimals(start);
       const realizedStart = out - BigInt(l.amountIn);
       // Start tokens are dollar stablecoins: one unit is one dollar.
@@ -198,10 +229,11 @@ export class LiveTrader {
     if (fixed) {
       await writeFile(`${this.cfg.ledgerPath}.bak-${Date.now()}`, text);
       await writeFile(this.cfg.ledgerPath, lines.map((l) => JSON.stringify(l)).join('\n') + '\n');
-      console.log(`[live] repaired the P&L of ${fixed} ledger entries from their receipts`);
     }
+    console.log(`[live] ledger repair: ${fixed} entries corrected from the chain, ${unresolved} could not be matched to a payment`);
     return fixed;
   }
+
   private pendingRestore: { day: string; today: number } | null = null;
 
   killed(): boolean {
