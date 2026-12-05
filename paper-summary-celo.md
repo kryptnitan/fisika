@@ -1,14 +1,14 @@
 # fisika paper trading record
 
-119 sessions over 37.1 days (109.1 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-05T15:13:44.294Z. Live Celo prices on free RPCs, nothing signed.
+120 sessions over 37.4 days (110.0 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-05T23:12:54.548Z. Live Celo prices on free RPCs, nothing signed.
 
 | | |
 |---|---|
-| Opportunities that cleared the first check | 17160 |
+| Opportunities that cleared the first check | 17188 |
 | Paper fills (passed live re-quote and every risk limit) | 508 |
 | Paper P&L | $169.2047 |
-| P&L per watched hour | $1.5512 |
-| RPC requests | 542,216 (1.38/s) |
+| P&L per watched hour | $1.5382 |
+| RPC requests | 546,780 (1.38/s) |
 | Venue refresh failures | {"textile":150} |
 
 ## Fills by cycle
@@ -24,8 +24,8 @@
 
 ## Why opportunities were skipped
 
-- edge_bps_below_min: 15142
-- inventory_exposure: 825
+- edge_bps_below_min: 15168
+- inventory_exposure: 827
 - edge_usd_below_min: 653
 - after_requote: edge_bps_below_min: 32
 
@@ -33,6 +33,7 @@
 
 | Start | Min | RPCs | Requests | Opps | Fills | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-05 22:17 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4564 | 28 | 0 | $0.0000 |
 | 2026-12-05 14:18 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4635 | 56 | 0 | $0.0000 |
 | 2026-12-05 04:19 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4541 | 57 | 0 | $0.0000 |
 | 2026-12-04 22:29 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4682 | 57 | 4 | $0.5522 |
@@ -80,4 +81,3 @@
 | 2026-11-18 13:05 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4733 | 187 | 4 | $0.6481 |
 | 2026-11-18 04:15 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4805 | 277 | 1 | $0.0720 |
 | 2026-11-17 22:18 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4895 | 25 | 0 | $0.0000 |
-| 2026-11-17 13:18 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4725 | 255 | 217 | $87.7762 |
