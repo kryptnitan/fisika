@@ -1,14 +1,14 @@
 # fisika paper trading record
 
-120 sessions over 37.4 days (110.0 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-05T23:12:54.548Z. Live Celo prices on free RPCs, nothing signed.
+121 sessions over 37.7 days (110.9 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-06T04:50:17.373Z. Live Celo prices on free RPCs, nothing signed.
 
 | | |
 |---|---|
-| Opportunities that cleared the first check | 17188 |
+| Opportunities that cleared the first check | 17225 |
 | Paper fills (passed live re-quote and every risk limit) | 508 |
 | Paper P&L | $169.2047 |
-| P&L per watched hour | $1.5382 |
-| RPC requests | 546,780 (1.38/s) |
+| P&L per watched hour | $1.5255 |
+| RPC requests | 550,991 (1.38/s) |
 | Venue refresh failures | {"textile":150} |
 
 ## Fills by cycle
@@ -24,8 +24,8 @@
 
 ## Why opportunities were skipped
 
-- edge_bps_below_min: 15168
-- inventory_exposure: 827
+- edge_bps_below_min: 15204
+- inventory_exposure: 828
 - edge_usd_below_min: 653
 - after_requote: edge_bps_below_min: 32
 
@@ -33,6 +33,7 @@
 
 | Start | Min | RPCs | Requests | Opps | Fills | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-06 03:55 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4211 | 37 | 0 | $0.0000 |
 | 2026-12-05 22:17 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4564 | 28 | 0 | $0.0000 |
 | 2026-12-05 14:18 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4635 | 56 | 0 | $0.0000 |
 | 2026-12-05 04:19 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4541 | 57 | 0 | $0.0000 |
@@ -80,4 +81,3 @@
 | 2026-11-18 21:24 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4467 | 62 | 0 | $0.0000 |
 | 2026-11-18 13:05 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4733 | 187 | 4 | $0.6481 |
 | 2026-11-18 04:15 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4805 | 277 | 1 | $0.0720 |
-| 2026-11-17 22:18 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4895 | 25 | 0 | $0.0000 |
