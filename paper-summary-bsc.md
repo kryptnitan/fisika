@@ -1,14 +1,14 @@
 # fisika paper trading record
 
-120 sessions over 37.4 days (110.0 hours watched), 2026-10-29T12:56:16.625Z to 2026-12-05T23:12:55.932Z. Live BNB Chain prices on free RPCs, nothing signed.
+121 sessions over 37.7 days (110.9 hours watched), 2026-10-29T12:56:16.625Z to 2026-12-06T04:50:12.945Z. Live BNB Chain prices on free RPCs, nothing signed.
 
 | | |
 |---|---|
-| Opportunities that cleared the first check | 8329 |
+| Opportunities that cleared the first check | 8547 |
 | Paper fills (passed live re-quote and every risk limit) | 31 |
 | Paper P&L | $26.9703 |
-| P&L per watched hour | $0.2452 |
-| RPC requests | 107,084 (0.27/s) |
+| P&L per watched hour | $0.2432 |
+| RPC requests | 107,970 (0.27/s) |
 | Venue refresh failures | {"textile":207} |
 
 ## Fills by cycle
@@ -22,7 +22,7 @@
 
 ## Why opportunities were skipped
 
-- edge_bps_below_min: 8064
+- edge_bps_below_min: 8282
 - inventory_exposure: 127
 - after_requote: edge_bps_below_min: 65
 - edge_usd_below_min: 41
@@ -32,6 +32,7 @@
 
 | Start | Min | RPCs | Requests | Opps | Fills | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-06 03:55 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 218 | 0 | $0.0000 |
 | 2026-12-05 22:17 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 214 | 0 | $0.0000 |
 | 2026-12-05 14:18 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 894 | 184 | 0 | $0.0000 |
 | 2026-12-05 04:19 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 895 | 221 | 0 | $0.0000 |
@@ -79,4 +80,3 @@
 | 2026-11-18 21:24 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 220 | 0 | $0.0000 |
 | 2026-11-18 13:06 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 68 | 0 | $0.0000 |
 | 2026-11-18 04:16 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 0 | 0 | $0.0000 |
-| 2026-11-17 22:18 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 0 | 0 | $0.0000 |
