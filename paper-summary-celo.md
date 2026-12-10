@@ -1,15 +1,15 @@
 # fisika paper trading record
 
-129 sessions over 41.2 days (118.3 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-09T17:27:49.090Z. Live Celo prices on free RPCs, nothing signed.
+130 sessions over 41.8 days (119.2 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-10T07:45:14.097Z. Live Celo prices on free RPCs, nothing signed.
 
 | | |
 |---|---|
-| Opportunities that cleared the first check | 17484 |
+| Opportunities that cleared the first check | 17666 |
 | Paper fills (passed live re-quote and every risk limit) | 509 |
 | Paper P&L | $169.2587 |
-| P&L per watched hour | $1.4314 |
-| RPC requests | 588,471 (1.38/s) |
-| Venue refresh failures | {"textile":156} |
+| P&L per watched hour | $1.4204 |
+| RPC requests | 592,913 (1.38/s) |
+| Venue refresh failures | {"textile":159} |
 
 ## Fills by cycle
 
@@ -24,7 +24,7 @@
 
 ## Why opportunities were skipped
 
-- edge_bps_below_min: 15453
+- edge_bps_below_min: 15635
 - inventory_exposure: 831
 - edge_usd_below_min: 654
 - after_requote: edge_bps_below_min: 37
@@ -33,6 +33,7 @@
 
 | Start | Min | RPCs | Requests | Opps | Fills | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-10 06:50 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4442 | 182 | 0 | $0.0000 |
 | 2026-12-09 16:32 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4541 | 6 | 0 | $0.0000 |
 | 2026-12-09 02:33 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4724 | 36 | 0 | $0.0000 |
 | 2026-12-08 16:38 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4869 | 28 | 0 | $0.0000 |
@@ -80,4 +81,3 @@
 | 2026-11-21 17:28 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4483 | 67 | 0 | $0.0000 |
 | 2026-11-21 09:45 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4543 | 170 | 0 | $0.0000 |
 | 2026-11-21 01:29 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4320 | 3 | 0 | $0.0000 |
-| 2026-11-20 20:10 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4470 | 43 | 0 | $0.0000 |
