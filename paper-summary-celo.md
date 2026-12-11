@@ -1,15 +1,15 @@
 # fisika paper trading record
 
-130 sessions over 41.8 days (119.2 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-10T07:45:14.097Z. Live Celo prices on free RPCs, nothing signed.
+131 sessions over 42.5 days (120.1 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-11T00:59:55.565Z. Live Celo prices on free RPCs, nothing signed.
 
 | | |
 |---|---|
 | Opportunities that cleared the first check | 17666 |
 | Paper fills (passed live re-quote and every risk limit) | 509 |
 | Paper P&L | $169.2587 |
-| P&L per watched hour | $1.4204 |
-| RPC requests | 592,913 (1.38/s) |
-| Venue refresh failures | {"textile":159} |
+| P&L per watched hour | $1.4095 |
+| RPC requests | 597,886 (1.38/s) |
+| Venue refresh failures | {"textile":286} |
 
 ## Fills by cycle
 
@@ -33,6 +33,7 @@
 
 | Start | Min | RPCs | Requests | Opps | Fills | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-11 00:04 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4973 | 0 | 0 | $0.0000 |
 | 2026-12-10 06:50 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4442 | 182 | 0 | $0.0000 |
 | 2026-12-09 16:32 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4541 | 6 | 0 | $0.0000 |
 | 2026-12-09 02:33 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4724 | 36 | 0 | $0.0000 |
@@ -80,4 +81,3 @@
 | 2026-11-21 23:11 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4618 | 59 | 0 | $0.0000 |
 | 2026-11-21 17:28 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4483 | 67 | 0 | $0.0000 |
 | 2026-11-21 09:45 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4543 | 170 | 0 | $0.0000 |
-| 2026-11-21 01:29 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4320 | 3 | 0 | $0.0000 |
