@@ -1,14 +1,14 @@
 # fisika paper trading record
 
-133 sessions over 43.8 days (121.9 hours watched), 2026-10-29T12:56:16.625Z to 2026-12-12T08:36:28.681Z. Live BNB Chain prices on free RPCs, nothing signed.
+134 sessions over 44.5 days (122.8 hours watched), 2026-10-29T12:56:16.625Z to 2026-12-13T00:57:21.890Z. Live BNB Chain prices on free RPCs, nothing signed.
 
 | | |
 |---|---|
-| Opportunities that cleared the first check | 10218 |
+| Opportunities that cleared the first check | 10219 |
 | Paper fills (passed live re-quote and every risk limit) | 31 |
 | Paper P&L | $26.9703 |
-| P&L per watched hour | $0.2212 |
-| RPC requests | 118,598 (0.27/s) |
+| P&L per watched hour | $0.2196 |
+| RPC requests | 119,484 (0.27/s) |
 | Venue refresh failures | {"textile":395} |
 
 ## Fills by cycle
@@ -22,7 +22,7 @@
 
 ## Why opportunities were skipped
 
-- edge_bps_below_min: 9953
+- edge_bps_below_min: 9954
 - inventory_exposure: 127
 - after_requote: edge_bps_below_min: 65
 - edge_usd_below_min: 41
@@ -32,6 +32,7 @@
 
 | Start | Min | RPCs | Requests | Opps | Fills | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-13 00:02 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 1 | 0 | $0.0000 |
 | 2026-12-12 07:41 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 79 | 0 | $0.0000 |
 | 2026-12-11 14:58 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 14 | 0 | $0.0000 |
 | 2026-12-11 00:04 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 882 | 70 | 0 | $0.0000 |
@@ -79,4 +80,3 @@
 | 2026-11-22 18:32 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 911 | 3 | 0 | $0.0000 |
 | 2026-11-22 11:15 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 220 | 0 | $0.0000 |
 | 2026-11-22 03:07 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 220 | 0 | $0.0000 |
-| 2026-11-21 23:11 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 217 | 0 | $0.0000 |
