@@ -1,15 +1,15 @@
 # fisika paper trading record
 
-135 sessions over 45.1 days (123.8 hours watched), 2026-10-29T12:56:16.625Z to 2026-12-13T14:17:09.895Z. Live BNB Chain prices on free RPCs, nothing signed.
+136 sessions over 45.7 days (124.7 hours watched), 2026-10-29T12:56:16.625Z to 2026-12-14T05:56:14.423Z. Live BNB Chain prices on free RPCs, nothing signed.
 
 | | |
 |---|---|
 | Opportunities that cleared the first check | 10219 |
 | Paper fills (passed live re-quote and every risk limit) | 31 |
 | Paper P&L | $26.9703 |
-| P&L per watched hour | $0.2179 |
-| RPC requests | 120,370 (0.27/s) |
-| Venue refresh failures | {"textile":397} |
+| P&L per watched hour | $0.2163 |
+| RPC requests | 121,256 (0.27/s) |
+| Venue refresh failures | {"textile":402} |
 
 ## Fills by cycle
 
@@ -32,6 +32,7 @@
 
 | Start | Min | RPCs | Requests | Opps | Fills | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-14 05:01 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 0 | 0 | $0.0000 |
 | 2026-12-13 13:22 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 0 | 0 | $0.0000 |
 | 2026-12-13 00:02 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 1 | 0 | $0.0000 |
 | 2026-12-12 07:41 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 79 | 0 | $0.0000 |
@@ -79,4 +80,3 @@
 | 2026-11-23 07:46 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 4 | 0 | $0.0000 |
 | 2026-11-23 00:17 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 0 | 0 | $0.0000 |
 | 2026-11-22 18:32 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 911 | 3 | 0 | $0.0000 |
-| 2026-11-22 11:15 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 220 | 0 | $0.0000 |
