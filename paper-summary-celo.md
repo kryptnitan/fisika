@@ -1,15 +1,15 @@
 # fisika paper trading record
 
-142 sessions over 48.8 days (130.2 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-17T08:09:32.675Z. Live Celo prices on free RPCs, nothing signed.
+143 sessions over 49.1 days (131.1 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-17T15:17:02.376Z. Live Celo prices on free RPCs, nothing signed.
 
 | | |
 |---|---|
-| Opportunities that cleared the first check | 17983 |
+| Opportunities that cleared the first check | 17991 |
 | Paper fills (passed live re-quote and every risk limit) | 513 |
 | Paper P&L | $169.5511 |
-| P&L per watched hour | $1.3026 |
-| RPC requests | 649,558 (1.39/s) |
-| Venue refresh failures | {"textile":301} |
+| P&L per watched hour | $1.2935 |
+| RPC requests | 653,778 (1.39/s) |
+| Venue refresh failures | {"textile":302} |
 
 ## Fills by cycle
 
@@ -24,8 +24,8 @@
 
 ## Why opportunities were skipped
 
-- edge_bps_below_min: 15939
-- inventory_exposure: 834
+- edge_bps_below_min: 15946
+- inventory_exposure: 835
 - edge_usd_below_min: 654
 - after_requote: edge_bps_below_min: 43
 
@@ -33,6 +33,7 @@
 
 | Start | Min | RPCs | Requests | Opps | Fills | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-17 14:21 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4220 | 8 | 0 | $0.0000 |
 | 2026-12-17 07:14 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4546 | 15 | 0 | $0.0000 |
 | 2026-12-17 00:55 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4872 | 1 | 0 | $0.0000 |
 | 2026-12-16 18:54 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4878 | 26 | 2 | $0.1294 |
@@ -80,4 +81,3 @@
 | 2026-11-26 02:49 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4886 | 7 | 4 | $0.2874 |
 | 2026-11-25 19:55 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4488 | 41 | 12 | $4.0245 |
 | 2026-11-25 09:49 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 5068 | 74 | 1 | $0.0831 |
-| 2026-11-25 00:40 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4512 | 47 | 0 | $0.0000 |
