@@ -1,15 +1,15 @@
 # fisika paper trading record
 
-141 sessions over 48.5 days (129.3 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-17T01:50:35.561Z. Live Celo prices on free RPCs, nothing signed.
+142 sessions over 48.8 days (130.2 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-17T08:09:32.675Z. Live Celo prices on free RPCs, nothing signed.
 
 | | |
 |---|---|
-| Opportunities that cleared the first check | 17968 |
+| Opportunities that cleared the first check | 17983 |
 | Paper fills (passed live re-quote and every risk limit) | 513 |
 | Paper P&L | $169.5511 |
-| P&L per watched hour | $1.3118 |
-| RPC requests | 645,012 (1.39/s) |
-| Venue refresh failures | {"textile":297} |
+| P&L per watched hour | $1.3026 |
+| RPC requests | 649,558 (1.39/s) |
+| Venue refresh failures | {"textile":301} |
 
 ## Fills by cycle
 
@@ -24,7 +24,7 @@
 
 ## Why opportunities were skipped
 
-- edge_bps_below_min: 15924
+- edge_bps_below_min: 15939
 - inventory_exposure: 834
 - edge_usd_below_min: 654
 - after_requote: edge_bps_below_min: 43
@@ -33,6 +33,7 @@
 
 | Start | Min | RPCs | Requests | Opps | Fills | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-17 07:14 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4546 | 15 | 0 | $0.0000 |
 | 2026-12-17 00:55 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4872 | 1 | 0 | $0.0000 |
 | 2026-12-16 18:54 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4878 | 26 | 2 | $0.1294 |
 | 2026-12-16 08:01 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 5055 | 12 | 1 | $0.0727 |
@@ -80,4 +81,3 @@
 | 2026-11-25 19:55 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4488 | 41 | 12 | $4.0245 |
 | 2026-11-25 09:49 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 5068 | 74 | 1 | $0.0831 |
 | 2026-11-25 00:40 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4512 | 47 | 0 | $0.0000 |
-| 2026-11-24 15:50 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 5005 | 267 | 1 | $0.0798 |
