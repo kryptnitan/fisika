@@ -1,15 +1,15 @@
 # fisika paper trading record
 
-144 sessions over 49.3 days (132.0 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-17T20:38:38.400Z. Live Celo prices on free RPCs, nothing signed.
+145 sessions over 49.5 days (132.9 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-18T00:31:42.096Z. Live Celo prices on free RPCs, nothing signed.
 
 | | |
 |---|---|
-| Opportunities that cleared the first check | 18016 |
+| Opportunities that cleared the first check | 18019 |
 | Paper fills (passed live re-quote and every risk limit) | 513 |
 | Paper P&L | $169.5511 |
-| P&L per watched hour | $1.2845 |
-| RPC requests | 657,968 (1.38/s) |
-| Venue refresh failures | {"textile":302} |
+| P&L per watched hour | $1.2756 |
+| RPC requests | 663,035 (1.39/s) |
+| Venue refresh failures | {"textile":307} |
 
 ## Fills by cycle
 
@@ -24,7 +24,7 @@
 
 ## Why opportunities were skipped
 
-- edge_bps_below_min: 15970
+- edge_bps_below_min: 15973
 - inventory_exposure: 835
 - edge_usd_below_min: 655
 - after_requote: edge_bps_below_min: 43
@@ -33,6 +33,7 @@
 
 | Start | Min | RPCs | Requests | Opps | Fills | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-17 23:36 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 5067 | 3 | 0 | $0.0000 |
 | 2026-12-17 19:43 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4190 | 25 | 0 | $0.0000 |
 | 2026-12-17 14:21 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4220 | 8 | 0 | $0.0000 |
 | 2026-12-17 07:14 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4546 | 15 | 0 | $0.0000 |
@@ -80,4 +81,3 @@
 | 2026-11-26 22:19 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4482 | 147 | 0 | $0.0000 |
 | 2026-11-26 12:24 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4785 | 67 | 4 | $0.5195 |
 | 2026-11-26 02:49 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4886 | 7 | 4 | $0.2874 |
-| 2026-11-25 19:55 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4488 | 41 | 12 | $4.0245 |
