@@ -1,15 +1,15 @@
 # fisika paper trading record
 
-146 sessions over 49.7 days (133.8 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-18T06:10:02.828Z. Live Celo prices on free RPCs, nothing signed.
+147 sessions over 50.0 days (134.8 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-18T12:15:07.043Z. Live Celo prices on free RPCs, nothing signed.
 
 | | |
 |---|---|
-| Opportunities that cleared the first check | 18019 |
+| Opportunities that cleared the first check | 18032 |
 | Paper fills (passed live re-quote and every risk limit) | 513 |
 | Paper P&L | $169.5511 |
-| P&L per watched hour | $1.2669 |
-| RPC requests | 667,540 (1.39/s) |
-| Venue refresh failures | {"textile":307} |
+| P&L per watched hour | $1.2583 |
+| RPC requests | 672,579 (1.39/s) |
+| Venue refresh failures | {"textile":308} |
 
 ## Fills by cycle
 
@@ -24,7 +24,7 @@
 
 ## Why opportunities were skipped
 
-- edge_bps_below_min: 15973
+- edge_bps_below_min: 15986
 - inventory_exposure: 835
 - edge_usd_below_min: 655
 - after_requote: edge_bps_below_min: 43
@@ -33,6 +33,7 @@
 
 | Start | Min | RPCs | Requests | Opps | Fills | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-18 11:19 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 5039 | 13 | 0 | $0.0000 |
 | 2026-12-18 05:14 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4505 | 0 | 0 | $0.0000 |
 | 2026-12-17 23:36 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 5067 | 3 | 0 | $0.0000 |
 | 2026-12-17 19:43 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4190 | 25 | 0 | $0.0000 |
@@ -80,4 +81,3 @@
 | 2026-11-27 15:01 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 5061 | 91 | 1 | $0.0511 |
 | 2026-11-27 05:01 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4239 | 49 | 0 | $0.0000 |
 | 2026-11-26 22:19 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4482 | 147 | 0 | $0.0000 |
-| 2026-11-26 12:24 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4785 | 67 | 4 | $0.5195 |
