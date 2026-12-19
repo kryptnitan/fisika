@@ -1,15 +1,15 @@
 # fisika paper trading record
 
-152 sessions over 51.0 days (139.3 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-19T12:56:27.545Z. Live Celo prices on free RPCs, nothing signed.
+153 sessions over 51.2 days (140.3 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-19T17:54:12.429Z. Live Celo prices on free RPCs, nothing signed.
 
 | | |
 |---|---|
-| Opportunities that cleared the first check | 18618 |
+| Opportunities that cleared the first check | 18720 |
 | Paper fills (passed live re-quote and every risk limit) | 513 |
 | Paper P&L | $169.5511 |
-| P&L per watched hour | $1.2169 |
-| RPC requests | 695,623 (1.39/s) |
-| Venue refresh failures | {"textile":310} |
+| P&L per watched hour | $1.2089 |
+| RPC requests | 699,992 (1.39/s) |
+| Venue refresh failures | {"textile":311} |
 
 ## Fills by cycle
 
@@ -24,15 +24,16 @@
 
 ## Why opportunities were skipped
 
-- edge_bps_below_min: 16202
+- edge_bps_below_min: 16303
 - edge_usd_below_min: 1024
 - inventory_exposure: 835
-- after_requote: edge_bps_below_min: 44
+- after_requote: edge_bps_below_min: 45
 
 ## Sessions
 
 | Start | Min | RPCs | Requests | Opps | Fills | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-19 16:59 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4369 | 102 | 0 | $0.0000 |
 | 2026-12-19 12:01 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4969 | 151 | 0 | $0.0000 |
 | 2026-12-19 06:13 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4303 | 209 | 0 | $0.0000 |
 | 2026-12-19 01:15 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4888 | 223 | 0 | $0.0000 |
@@ -80,4 +81,3 @@
 | 2026-11-29 13:19 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4861 | 55 | 1 | $0.0529 |
 | 2026-11-29 03:43 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4258 | 28 | 0 | $0.0000 |
 | 2026-11-28 22:46 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4300 | 47 | 1 | $0.0593 |
-| 2026-11-28 16:51 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4094 | 86 | 0 | $0.0000 |
