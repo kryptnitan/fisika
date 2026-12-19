@@ -1,14 +1,14 @@
 # fisika paper trading record
 
-149 sessions over 50.4 days (136.6 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-18T22:50:32.174Z. Live Celo prices on free RPCs, nothing signed.
+150 sessions over 50.6 days (137.5 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-19T02:10:15.569Z. Live Celo prices on free RPCs, nothing signed.
 
 | | |
 |---|---|
-| Opportunities that cleared the first check | 18035 |
+| Opportunities that cleared the first check | 18258 |
 | Paper fills (passed live re-quote and every risk limit) | 513 |
 | Paper P&L | $169.5511 |
-| P&L per watched hour | $1.2414 |
-| RPC requests | 681,463 (1.39/s) |
+| P&L per watched hour | $1.2331 |
+| RPC requests | 686,351 (1.39/s) |
 | Venue refresh failures | {"textile":308} |
 
 ## Fills by cycle
@@ -24,15 +24,16 @@
 
 ## Why opportunities were skipped
 
-- edge_bps_below_min: 15989
+- edge_bps_below_min: 16005
+- edge_usd_below_min: 861
 - inventory_exposure: 835
-- edge_usd_below_min: 655
-- after_requote: edge_bps_below_min: 43
+- after_requote: edge_bps_below_min: 44
 
 ## Sessions
 
 | Start | Min | RPCs | Requests | Opps | Fills | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-19 01:15 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4888 | 223 | 0 | $0.0000 |
 | 2026-12-18 21:55 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4398 | 3 | 0 | $0.0000 |
 | 2026-12-18 17:42 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4486 | 0 | 0 | $0.0000 |
 | 2026-12-18 11:19 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 5039 | 13 | 0 | $0.0000 |
@@ -80,4 +81,3 @@
 | 2026-11-28 16:51 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4094 | 86 | 0 | $0.0000 |
 | 2026-11-28 07:43 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4833 | 83 | 0 | $0.0000 |
 | 2026-11-27 23:26 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4348 | 81 | 1 | $0.0628 |
-| 2026-11-27 15:01 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 5061 | 91 | 1 | $0.0511 |
