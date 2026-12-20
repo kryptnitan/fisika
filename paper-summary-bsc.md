@@ -1,14 +1,14 @@
 # fisika paper trading record
 
-157 sessions over 51.8 days (143.9 hours watched), 2026-10-29T12:56:16.625Z to 2026-12-20T08:58:36.808Z. Live BNB Chain prices on free RPCs, nothing signed.
+158 sessions over 52.1 days (144.8 hours watched), 2026-10-29T12:56:16.625Z to 2026-12-20T15:24:36.054Z. Live BNB Chain prices on free RPCs, nothing signed.
 
 | | |
 |---|---|
-| Opportunities that cleared the first check | 10245 |
+| Opportunities that cleared the first check | 10246 |
 | Paper fills (passed live re-quote and every risk limit) | 31 |
 | Paper P&L | $26.9703 |
-| P&L per watched hour | $0.1874 |
-| RPC requests | 139,898 (0.27/s) |
+| P&L per watched hour | $0.1862 |
+| RPC requests | 140,784 (0.27/s) |
 | Venue refresh failures | {"textile":460} |
 
 ## Fills by cycle
@@ -22,7 +22,7 @@
 
 ## Why opportunities were skipped
 
-- edge_bps_below_min: 9969
+- edge_bps_below_min: 9970
 - inventory_exposure: 127
 - after_requote: edge_bps_below_min: 69
 - edge_usd_below_min: 48
@@ -32,6 +32,7 @@
 
 | Start | Min | RPCs | Requests | Opps | Fills | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-20 14:29 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 1 | 0 | $0.0000 |
 | 2026-12-20 08:03 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 0 | 0 | $0.0000 |
 | 2026-12-20 01:53 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 0 | 0 | $0.0000 |
 | 2026-12-19 23:01 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 0 | 0 | $0.0000 |
@@ -79,4 +80,3 @@
 | 2026-12-02 04:24 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 219 | 0 | $0.0000 |
 | 2026-12-01 06:50 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 0 | 0 | $0.0000 |
 | 2026-11-30 15:21 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 175 | 0 | $0.0000 |
-| 2026-11-30 03:25 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 0 | 0 | $0.0000 |
