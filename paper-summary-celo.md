@@ -1,15 +1,15 @@
 # fisika paper trading record
 
-164 sessions over 53.7 days (150.3 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-22T04:49:04.154Z. Live Celo prices on free RPCs, nothing signed.
+165 sessions over 54.0 days (151.3 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-22T12:25:24.516Z. Live Celo prices on free RPCs, nothing signed.
 
 | | |
 |---|---|
-| Opportunities that cleared the first check | 19294 |
+| Opportunities that cleared the first check | 19322 |
 | Paper fills (passed live re-quote and every risk limit) | 514 |
 | Paper P&L | $169.6167 |
-| P&L per watched hour | $1.1283 |
-| RPC requests | 750,885 (1.39/s) |
-| Venue refresh failures | {"textile":334} |
+| P&L per watched hour | $1.1214 |
+| RPC requests | 755,640 (1.39/s) |
+| Venue refresh failures | {"textile":339} |
 
 ## Fills by cycle
 
@@ -24,7 +24,7 @@
 
 ## Why opportunities were skipped
 
-- edge_bps_below_min: 16875
+- edge_bps_below_min: 16903
 - edge_usd_below_min: 1024
 - inventory_exposure: 835
 - after_requote: edge_bps_below_min: 46
@@ -33,6 +33,7 @@
 
 | Start | Min | RPCs | Requests | Opps | Fills | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-22 11:30 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4755 | 28 | 0 | $0.0000 |
 | 2026-12-22 03:54 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 5006 | 216 | 0 | $0.0000 |
 | 2026-12-21 22:36 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4517 | 22 | 0 | $0.0000 |
 | 2026-12-21 15:05 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4527 | 15 | 0 | $0.0000 |
@@ -80,4 +81,3 @@
 | 2026-12-05 22:17 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4564 | 28 | 0 | $0.0000 |
 | 2026-12-05 14:18 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4635 | 56 | 0 | $0.0000 |
 | 2026-12-05 04:19 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4541 | 57 | 0 | $0.0000 |
-| 2026-12-04 22:29 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4682 | 57 | 4 | $0.5522 |
