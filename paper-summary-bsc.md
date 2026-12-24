@@ -1,15 +1,15 @@
 # fisika paper trading record
 
-173 sessions over 56.1 days (158.6 hours watched), 2026-10-29T12:56:16.625Z to 2026-12-24T14:47:19.357Z. Live BNB Chain prices on free RPCs, nothing signed.
+174 sessions over 56.3 days (159.5 hours watched), 2026-10-29T12:56:16.625Z to 2026-12-24T20:53:18.004Z. Live BNB Chain prices on free RPCs, nothing signed.
 
 | | |
 |---|---|
-| Opportunities that cleared the first check | 10251 |
+| Opportunities that cleared the first check | 10252 |
 | Paper fills (passed live re-quote and every risk limit) | 31 |
 | Paper P&L | $26.9703 |
-| P&L per watched hour | $0.1701 |
-| RPC requests | 154,074 (0.27/s) |
-| Venue refresh failures | {"textile":490} |
+| P&L per watched hour | $0.1691 |
+| RPC requests | 154,960 (0.27/s) |
+| Venue refresh failures | {"textile":491} |
 
 ## Fills by cycle
 
@@ -22,7 +22,7 @@
 
 ## Why opportunities were skipped
 
-- edge_bps_below_min: 9975
+- edge_bps_below_min: 9976
 - inventory_exposure: 127
 - after_requote: edge_bps_below_min: 69
 - edge_usd_below_min: 48
@@ -32,6 +32,7 @@
 
 | Start | Min | RPCs | Requests | Opps | Fills | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-24 19:58 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 1 | 0 | $0.0000 |
 | 2026-12-24 13:52 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 0 | 0 | $0.0000 |
 | 2026-12-24 06:14 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 0 | 0 | $0.0000 |
 | 2026-12-24 00:17 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 0 | 0 | $0.0000 |
@@ -79,4 +80,3 @@
 | 2026-12-09 16:32 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 108 | 0 | $0.0000 |
 | 2026-12-09 02:33 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 217 | 0 | $0.0000 |
 | 2026-12-08 16:38 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 188 | 0 | $0.0000 |
-| 2026-12-08 04:20 | 55 | https://bsc-dataseed.bnbchain.org, https://bsc-rpc.publicnode.com | 886 | 215 | 0 | $0.0000 |
