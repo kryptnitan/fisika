@@ -1,15 +1,15 @@
 # fisika paper trading record
 
-186 sessions over 59.2 days (170.5 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-27T17:02:46.188Z. Live Celo prices on free RPCs, nothing signed.
+187 sessions over 59.4 days (171.4 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-27T21:34:03.184Z. Live Celo prices on free RPCs, nothing signed.
 
 | | |
 |---|---|
-| Opportunities that cleared the first check | 20005 |
+| Opportunities that cleared the first check | 20006 |
 | Paper fills (passed live re-quote and every risk limit) | 522 |
 | Paper P&L | $170.5420 |
-| P&L per watched hour | $1.0002 |
-| RPC requests | 852,333 (1.39/s) |
-| Venue refresh failures | {"textile":358} |
+| P&L per watched hour | $0.9949 |
+| RPC requests | 856,821 (1.39/s) |
+| Venue refresh failures | {"textile":363} |
 
 ## Fills by cycle
 
@@ -24,7 +24,7 @@
 
 ## Why opportunities were skipped
 
-- edge_bps_below_min: 17563
+- edge_bps_below_min: 17564
 - edge_usd_below_min: 1025
 - inventory_exposure: 842
 - after_requote: edge_bps_below_min: 53
@@ -33,6 +33,7 @@
 
 | Start | Min | RPCs | Requests | Opps | Fills | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-27 20:38 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4488 | 1 | 0 | $0.0000 |
 | 2026-12-27 16:07 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4410 | 0 | 0 | $0.0000 |
 | 2026-12-27 08:46 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4455 | 39 | 0 | $0.0000 |
 | 2026-12-27 01:28 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4043 | 16 | 0 | $0.0000 |
@@ -80,4 +81,3 @@
 | 2026-12-17 07:14 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4546 | 15 | 0 | $0.0000 |
 | 2026-12-17 00:55 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4872 | 1 | 0 | $0.0000 |
 | 2026-12-16 18:54 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4878 | 26 | 2 | $0.1294 |
-| 2026-12-16 08:01 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 5055 | 12 | 1 | $0.0727 |
