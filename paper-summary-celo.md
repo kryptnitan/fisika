@@ -1,15 +1,15 @@
 # fisika paper trading record
 
-191 sessions over 60.6 days (175.1 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-29T03:18:14.867Z. Live Celo prices on free RPCs, nothing signed.
+192 sessions over 61.0 days (176.0 hours watched), 2026-10-29T12:56:17.084Z to 2026-12-29T11:48:14.470Z. Live Celo prices on free RPCs, nothing signed.
 
 | | |
 |---|---|
-| Opportunities that cleared the first check | 20162 |
+| Opportunities that cleared the first check | 20204 |
 | Paper fills (passed live re-quote and every risk limit) | 524 |
 | Paper P&L | $170.6802 |
-| P&L per watched hour | $0.9749 |
-| RPC requests | 875,938 (1.39/s) |
-| Venue refresh failures | {"textile":387} |
+| P&L per watched hour | $0.9698 |
+| RPC requests | 880,653 (1.39/s) |
+| Venue refresh failures | {"textile":396} |
 
 ## Fills by cycle
 
@@ -24,15 +24,16 @@
 
 ## Why opportunities were skipped
 
-- edge_bps_below_min: 17715
-- edge_usd_below_min: 1025
-- inventory_exposure: 843
+- edge_bps_below_min: 17755
+- edge_usd_below_min: 1026
+- inventory_exposure: 844
 - after_requote: edge_bps_below_min: 55
 
 ## Sessions
 
 | Start | Min | RPCs | Requests | Opps | Fills | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-29 10:53 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4715 | 42 | 0 | $0.0000 |
 | 2026-12-29 02:23 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4823 | 1 | 0 | $0.0000 |
 | 2026-12-28 18:58 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4723 | 42 | 2 | $0.1382 |
 | 2026-12-28 08:03 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4530 | 27 | 0 | $0.0000 |
@@ -80,4 +81,3 @@
 | 2026-12-18 11:19 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 5039 | 13 | 0 | $0.0000 |
 | 2026-12-18 05:14 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4505 | 0 | 0 | $0.0000 |
 | 2026-12-17 23:36 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 5067 | 3 | 0 | $0.0000 |
-| 2026-12-17 19:43 | 55 | https://forno.celo.org, https://celo-rpc.publicnode.com | 4190 | 25 | 0 | $0.0000 |
